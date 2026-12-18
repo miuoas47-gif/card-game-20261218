@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lanternfall — a duel of the nine tides</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="viewport">
+  <div id="stage">
+    <div id="backdrop" aria-hidden="true">
+      <span class="moon"></span>
+      <span class="lantern-glow glow-a"></span>
+      <span class="lantern-glow glow-b"></span>
+      <span class="lantern-glow glow-c"></span>
+    </div>
+
+    <header id="topbar">
+      <div class="brand"><span class="brand-mark">✦</span> LANTERNFALL</div>
+      <div id="keeper-plate"></div>
+      <div id="match-plate"></div>
+      <nav id="top-actions">
+        <button id="btn-help" class="icon-btn" title="How to play (H)">? Rules</button>
+        <button id="btn-sound" class="icon-btn" title="Toggle sound (M)">♪ Sound</button>
+        <button id="btn-restart" class="icon-btn" title="Restart duel (R)">↻ Restart</button>
+        <button id="btn-menu" class="icon-btn" title="Back to title">☰ Title</button>
+      </nav>
+    </header>
+
+    <section id="keeper-row">
+      <div id="keeper-deck" class="pile-plate"></div>
+      <div id="keeper-hand-slot"></div>
+      <div id="element-wheel" title="Element advantage: each beats the next for +2 power">
+        <span class="wheel-ember">▲ Ember</span><span class="wheel-arrow">›</span>
+        <span class="wheel-grove">◆ Grove</span><span class="wheel-arrow">›</span>
+        <span class="wheel-tide">≈ Tide</span><span class="wheel-arrow">›</span>
+        <span class="wheel-ember">▲ Ember</span>
+        <span class="wheel-star">✦ Star +1</span>
+        <span class="wheel-note">advantage = +2 power per card</span>
+      </div>
+    </section>
+
+    <main id="board">
+      <aside id="player-plate" class="side-plate"></aside>
+      <div id="lanes-slot"></div>
+      <aside id="command-plate" class="side-plate">
+        <div id="phase-banner"></div>
+        <button id="btn-end" class="end-btn">End round<small>lanes clash · Enter</small></button>
+        <button id="btn-burn" class="burn-btn">🔥 Burn selected<small>+1 ember, once a round · B</small></button>
+        <div id="log" aria-live="polite"></div>
+      </aside>
+    </main>
+
+    <section id="hand-row">
+      <div id="hand-slot"></div>
+    </section>
+
+    <footer id="statusbar">
+      <span id="status-text"></span>
+      <span id="keys-hint">1–7 select · Q W E play to lane · B burn · Enter end round · H rules · M mute</span>
+    </footer>
+
+    <div id="overlay-slot"></div>
+  </div>
+</div>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
